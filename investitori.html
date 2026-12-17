@@ -187,6 +187,24 @@ body{padding-bottom:calc(var(--mbar-h) + env(safe-area-inset-bottom,0px))}
 {"@type":"Question","name":"Posso comprare io i materiali, per risparmiare?","acceptedAnswer":{"@type":"Answer","text":"Si può, ma spezza la tracciabilità che serve per la conformità finale: se i materiali non risultano nelle nostre fatture, il dossier di conformità resta incompleto, e con lui la detrazione fiscale e la tranquillità del rogito. Il risparmio sul materiale spesso costa più caro nel dossier finale."}}
 ]}
 </script>
+<script>
+(function(){var K='tf_consent';
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+window.tfLoadGA=function(){if(window.__tfGA)return;window.__tfGA=1;
+var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-K2ZMN01S3M';
+document.head.appendChild(s);gtag('js',new Date());gtag('config','G-K2ZMN01S3M',{anonymize_ip:true});};
+window.tfLoadPixel=function(){if(window.__tfPX)return;window.__tfPX=1;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','943692917992828');fbq('track','PageView');};
+try{if(localStorage.getItem(K)==='all'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});tfLoadGA();tfLoadPixel();}}catch(e){}
+})();
+</script>
+<script>
+document.addEventListener("click",function(e){
+var l=e.target.closest("a[href*='wa.me']");
+if(!l||typeof gtag!=="function")return;
+gtag("event","whatsapp_click",{event_category:"lead",event_label:"investitori",transport_type:"beacon"});
+});
+</script>
 </head>
 <body>
 

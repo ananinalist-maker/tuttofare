@@ -51,6 +51,7 @@ try{if(localStorage.getItem(K)==='all'){gtag('consent','update',{analytics_stora
   "url": "https://tuttofare-roma.it/",
   "description": "Impresa artigiana di ristrutturazioni a Roma e Viterbo: ristrutturazioni complete di case e appartamenti, bagni e cucine, rifacimento impianti, pavimenti, imbiancatura di tutta la casa, tetti e facciate, climatizzatori. Niente pronto intervento né piccole riparazioni.",
   "telephone": "+393894481853",
+  "email": "info@tuttofare-roma.it",
   "image": "https://tuttofare-roma.it/img/og-tuttofare.jpg",
   "logo": {"@type": "ImageObject", "url": "https://tuttofare-roma.it/apple-touch-icon.png", "width": 180, "height": 180},
   "address": {
@@ -828,6 +829,7 @@ body{padding-bottom:calc(var(--mbar-h) + env(safe-area-inset-bottom,0px))}
       <p class="lede rv" style="color:rgba(255,255,255,.72)">Dicci che lavoro è, quanti metri quadri e per quando: ti rispondiamo con una valutazione onesta e, se il lavoro fa per noi, fissiamo il sopralluogo gratuito.</p>
       <ul class="contact-list rv">
         <li>WhatsApp / Tel: <a href="tel:+393894481853">389 448 1853</a></li>
+        <li>Email: <a href="mailto:info@tuttofare-roma.it">info@tuttofare-roma.it</a></li>
         <li>Zone: Roma e provincia &middot; Viterbo e provincia</li>
         <li>Sopralluogo e preventivo sempre gratuiti</li>
         <li>Ristrutturazioni e lavori interi, niente pronto intervento</li>
@@ -902,7 +904,7 @@ body{padding-bottom:calc(var(--mbar-h) + env(safe-area-inset-bottom,0px))}
 <footer>
   <div class="wrap foot">
     <b>TUTTOFARE</b>
-    <div>Ristrutturazioni a Roma, Viterbo, Sutri, Nepi, Civita Castellana, Bracciano e provincia &middot; WhatsApp 389 448 1853</div>
+    <div>Ristrutturazioni a Roma, Viterbo, Sutri, Nepi, Civita Castellana, Bracciano e provincia &middot; WhatsApp 389 448 1853 &middot; <a href="mailto:info@tuttofare-roma.it">info@tuttofare-roma.it</a></div>
     <div>Ristrutturazioni e lavori interi, non piccole riparazioni. Al momento non cerchiamo personale.</div>
     <div><a href="/chi-siamo" style="color:inherit;text-decoration:underline">Chi siamo</a> &middot; <a href="/guide" style="color:inherit;text-decoration:underline">Guide</a> &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a> &middot; &copy; 2026 Tuttofare &middot; <a href="https://share.google/HWAgTIHzjtyk2pH0P" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Trovaci su Google</a> &middot; <a href="https://www.instagram.com/tuttofare.roma/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Instagram</a></div>
     <div class="foot-credit">Sito creato da Anna &mdash; scrivimi su Telegram <a href="https://t.me/meannush" target="_blank" rel="noopener" style="color:inherit">@meannush</a> se vuoi un sito così per la tua attività.</div>
@@ -1255,6 +1257,7 @@ font-size:14.5px;line-height:1.55;display:none}
 #tfck button{cursor:pointer;border:0;border-radius:8px;padding:10px 18px;font:600 14px/1 'IBM Plex Sans',system-ui,sans-serif}
 #tfck .ok{background:#F5B82E;color:#0A0F1C}
 #tfck .no{background:transparent;color:#C9D2DD;border:1px solid rgba(255,255,255,.24)}
+@media(min-width:769px){#tfck{max-width:920px;bottom:12px;padding:10px 14px 10px 18px;font-size:13.5px;line-height:1.45}#tfck.on{display:flex;align-items:center;gap:18px}#tfck p{margin:0;flex:1}#tfck .r{flex-wrap:nowrap;flex:none}}
 @media(max-width:768px){#tfck{left:8px;right:8px;bottom:calc(var(--mbar-h,0px) + env(safe-area-inset-bottom,0px) + 8px);padding:10px 12px;font-size:12.5px;line-height:1.4;border-radius:10px}#tfck p{margin:0 0 8px}#tfck .r{flex-wrap:nowrap;gap:8px}#tfck button{flex:1 1 0;padding:10px 8px}}
 </style>
 <div id="tfck" role="dialog" aria-label="Cookie">
@@ -1267,9 +1270,11 @@ font-size:14.5px;line-height:1.55;display:none}
 <script>
 (function(){var K='tf_consent',b=document.getElementById('tfck');if(!b)return;
 var v=null;try{v=localStorage.getItem(K);}catch(e){}
+window.tfLoadClarity=function(){if(window.__tfCL)return;window.__tfCL=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zuib4kl167');clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});};
+if(v==='all')tfLoadClarity();
 if(!v)b.classList.add('on');
 function set(x){try{localStorage.setItem(K,x);}catch(e){}b.classList.remove('on');
-if(x==='all'){if(window.gtag)gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});if(window.tfLoadGA)tfLoadGA();if(window.tfLoadPixel)tfLoadPixel();}}
+if(x==='all'){if(window.gtag)gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});if(window.tfLoadGA)tfLoadGA();if(window.tfLoadPixel)tfLoadPixel();tfLoadClarity();}}
 document.getElementById('tfckY').onclick=function(){set('all');};
 document.getElementById('tfckN').onclick=function(){set('necessary');};
 })();
